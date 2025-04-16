@@ -8,16 +8,16 @@ Another great thing about **Sprunki Phase 3** is that it gives you a lot of free
 
 You should definitely go with Sprunki Phase 3. Welcome to the magical world of Sprunki Game! Let's explore its secrets!
 
-https://www.youtube.com/@sprunkigamesocial
-https://x.com/SprunkiGame00
-https://www.pinterest.com/sprunkigamesocial/
-https://www.reddit.com/user/Ashamed-Ad-3020/
-https://soundcloud.com/sprunki-game-8175949
-https://www.behance.net/sprunkigame1
-https://www.twitch.tv/sprunkigamesocial
-https://sprunkigameblog.wordpress.com/
-https://www.tumblr.com/blog/sprunkigamesocial
-https://www.giantbomb.com/profile/sprunkigamesoci/
-https://trello.com/u/sprunkigame
-https://band.us/band/97180509
-https://wakelet.com/@SprunkiGame28105
+* https://www.youtube.com/@sprunkigamesocial
+* https://x.com/SprunkiGame00
+* https://www.pinterest.com/sprunkigamesocial/
+* https://www.reddit.com/user/Ashamed-Ad-3020/
+* https://soundcloud.com/sprunki-game-8175949
+* https://www.behance.net/sprunkigame1
+* https://www.twitch.tv/sprunkigamesocial
+* https://sprunkigameblog.wordpress.com/
+* https://www.tumblr.com/blog/sprunkigamesocial
+* https://www.giantbomb.com/profile/sprunkigamesoci/
+* https://trello.com/u/sprunkigame
+* https://band.us/band/97180509
+* https://wakelet.com/@SprunkiGame28105
